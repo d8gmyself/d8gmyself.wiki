@@ -61,5 +61,5 @@ public synchronized Method getWriteMethod() {
 }
 ```
 JDK为什么要这么改？    
-个人猜想有两点，一是JavaBean规范，再一个可能是因为在字节码层面，returnType可以作为重载依据。    
+个人猜想有两点，一是JavaBean规范，再一个可能是因为在字节码层面，只有ReturnType不同的方法可以共存。    
 所以，为了更好的兼容性，还是老老实实写完整的Builder模式吧。
